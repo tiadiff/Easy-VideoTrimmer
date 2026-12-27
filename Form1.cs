@@ -54,6 +54,7 @@ public partial class Form1 : Form
 
     public Form1()
     {
+        this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(System.Windows.Forms.Application.ExecutablePath);
         InitializeComponentManual();
         Core.Initialize();
         _libVLC = new LibVLC();
